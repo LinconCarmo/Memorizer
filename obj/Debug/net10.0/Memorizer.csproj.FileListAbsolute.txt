@@ -1,0 +1,14 @@
+C:\Users\BadWo\Desktop\Memorizer\obj\Debug\net10.0\Memorizer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BadWo\Desktop\Memorizer\obj\Debug\net10.0\Memorizer.AssemblyInfoInputs.cache
+C:\Users\BadWo\Desktop\Memorizer\obj\Debug\net10.0\Memorizer.AssemblyInfo.cs
+C:\Users\BadWo\Desktop\Memorizer\obj\Debug\net10.0\Memorizer.csproj.CoreCompileInputs.cache
+C:\Users\BadWo\Desktop\Memorizer\bin\Debug\net10.0\Memorizer.exe
+C:\Users\BadWo\Desktop\Memorizer\bin\Debug\net10.0\Memorizer.deps.json
+C:\Users\BadWo\Desktop\Memorizer\bin\Debug\net10.0\Memorizer.runtimeconfig.json
+C:\Users\BadWo\Desktop\Memorizer\bin\Debug\net10.0\Memorizer.dll
+C:\Users\BadWo\Desktop\Memorizer\bin\Debug\net10.0\Memorizer.pdb
+C:\Users\BadWo\Desktop\Memorizer\obj\Debug\net10.0\Memorizer.dll
+C:\Users\BadWo\Desktop\Memorizer\obj\Debug\net10.0\refint\Memorizer.dll
+C:\Users\BadWo\Desktop\Memorizer\obj\Debug\net10.0\Memorizer.pdb
+C:\Users\BadWo\Desktop\Memorizer\obj\Debug\net10.0\Memorizer.genruntimeconfig.cache
+C:\Users\BadWo\Desktop\Memorizer\obj\Debug\net10.0\ref\Memorizer.dll
